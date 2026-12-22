@@ -19,9 +19,9 @@
 **Tech: C#**
 
 **Project 2:**
-**[Webcam FPS Counter](https://github.com/mxrtybg/webcam-fps-counter)**
-
-**A basic C# program using OpenCvSharp that opens my webcam, displays the live FPS and then quits when I press `q`.**
+- **[Webcam FPS Counter](https://github.com/mxrtybg/webcam-fps-counter)**  
+  **A basic C# program using OpenCvSharp that opens my webcam, displays the live FPS and then quits when I press `q`.**  
+  **Tech: C#, OpenCvSharp**
 ---
 
 ### Current Goals
