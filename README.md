@@ -1,6 +1,6 @@
 # Hello, I'm Martin, or you can call me Marty!
 
-I'm a high school student in Year 8; I am a beginner in Programming, and I'm constantly improving. I am currently working with C#, and my goal is to become a cybersecurity specialist.
+ I'm a high school student in Year 8; I am a beginner in Programming, and I'm constantly improving. I am currently working with C#, and my goal is to become a cybersecurity specialist.
 
 ---
 
@@ -12,7 +12,10 @@ I'm a high school student in Year 8; I am a beginner in Programming, and I'm con
 ---
 
 ### Projects & Practice
-(None yet, sorry!)
+**Project 1:**
+- **[Simple Log-in Check](https://github.com/mxrtybg/Simple-Log-in-Check)**
+**A simple C# console app that checks a password and prints "Access Granted!" or "Access Denied!".**
+**Tech: C#**
 ---
 
 ### Current Goals
