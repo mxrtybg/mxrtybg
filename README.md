@@ -17,8 +17,10 @@
 - **[Simple Log-in Check](https://github.com/mxrtybg/Simple-Log-in-Check)**
 **A simple C# console app that checks a password and prints "Access Granted!" or "Access Denied!".**
 **Tech: C#**
+
 **Project 2:**
 **[Webcam FPS Counter](https://github.com/mxrtybg/webcam-fps-counter)**
+
 **A basic C# program using OpenCvSharp that opens my webcam, displays the live FPS and then quits when I press `q`.**
 ---
 
