@@ -12,15 +12,7 @@ I'm a high school student in Year 8; I am a beginner in Programming, and I'm con
 ---
 
 ### Projects & Practice
-
-- **[Project Name 1](link-to-repo)**  
-  A little tool/script I put together whilst playing around.  
-  *Tech:* `C#`
-
-- **[Project Name 2](link-to-repo)**  
-  A console app or a practice project.  
-  *Tech:* `C#`
-
+(None yet, sorry!)
 ---
 
 ### Current Goals
