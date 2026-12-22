@@ -14,9 +14,9 @@
 
 ### Projects & Practice
 **Project 1:**
-- **[Simple Log-in Check](https://github.com/mxrtybg/Simple-Log-in-Check)**
-**A simple C# console app that checks a password and prints "Access Granted!" or "Access Denied!".**
-**Tech: C#**
+- **[Simple Log-in Check](https://github.com/mxrtybg/Simple-Log-in-Check)**  
+  **A simple C# console app that checks a password and prints "Access Granted!" or "Access Denied!".**  
+  **Tech: C#**
 
 **Project 2:**
 - **[Webcam FPS Counter](https://github.com/mxrtybg/webcam-fps-counter)**  
